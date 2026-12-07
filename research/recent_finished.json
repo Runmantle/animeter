@@ -16,5 +16,23 @@
   "eps": 16,
   "found": "2026-11-30",
   "handled": false
+ },
+ {
+  "series": "jojo",
+  "season_id": 210482,
+  "season": "STEEL BALL RUN JoJo's Bizarre Adventure 2nd - 3rd STAGE",
+  "number": 9,
+  "eps": 11,
+  "found": "2026-12-07",
+  "handled": false
+ },
+ {
+  "series": "thelegendofhei",
+  "season_id": 206244,
+  "season": "Luo Xiaohei Zhan Ji: Xue Qian Pian",
+  "number": 3,
+  "eps": 6,
+  "found": "2026-12-07",
+  "handled": false
  }
 ]
