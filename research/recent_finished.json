@@ -34,5 +34,32 @@
   "eps": 6,
   "found": "2026-12-07",
   "handled": false
+ },
+ {
+  "series": "overgeared",
+  "season_id": 212888,
+  "season": "Overgeared",
+  "number": 1,
+  "eps": 12,
+  "found": "2026-12-14",
+  "handled": false
+ },
+ {
+  "series": "awildlastbossappeared",
+  "season_id": 204389,
+  "season": "A Wild Last Boss Appeared! Season 2",
+  "number": 2,
+  "eps": 12,
+  "found": "2026-12-14",
+  "handled": false
+ },
+ {
+  "series": "asareincarnatedaristocra",
+  "season_id": 185756,
+  "season": "As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World Season 3",
+  "number": 3,
+  "eps": 12,
+  "found": "2026-12-14",
+  "handled": false
  }
 ]
